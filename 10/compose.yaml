@@ -1,0 +1,9 @@
+name: lab-10
+
+services:
+  web:
+    image: php:8.5-apache
+    ports:
+      - "127.0.0.1:8087:80"
+    volumes:
+      - .:/var/www/html:ro
