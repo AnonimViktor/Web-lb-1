@@ -1,0 +1,12 @@
+name: lab-4
+
+services:
+  web:
+    image: php:8.5-apache
+    ports:
+      - "8081:80"
+    environment:
+      LAB_LOGIN_USERNAME: "${LAB_LOGIN_USERNAME:-}"
+      LAB_LOGIN_PASSWORD: "${LAB_LOGIN_PASSWORD:-}"
+    volumes:
+      - .:/var/www/html:ro
