@@ -1,0 +1,28 @@
+name: lab-7
+
+services:
+  web:
+    build: .
+    environment:
+      LAB_LOGIN_USERNAME: "${LAB_LOGIN_USERNAME:-}"
+      LAB_LOGIN_PASSWORD: "${LAB_LOGIN_PASSWORD:-}"
+      LAB_DB_PASSWORD: "${LAB_DB_PASSWORD:?Set LAB_DB_PASSWORD}"
+    ports:
+      - "127.0.0.1:8084:80"
+    volumes:
+      - .:/var/www/html:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mariadb:11
+    environment:
+      MARIADB_ROOT_PASSWORD: "${LAB_DB_PASSWORD:?Set LAB_DB_PASSWORD}"
+      MARIADB_DATABASE: lab5_data
+    volumes:
+      - ./lab5_data.sql:/docker-entrypoint-initdb.d/lab5_data.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 2s
+      retries: 30

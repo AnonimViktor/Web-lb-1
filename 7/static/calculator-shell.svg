@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 480" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="olive" x2="0" y2="1">
+      <stop stop-color="#777d53"/>
+      <stop offset=".52" stop-color="#565d3b"/>
+      <stop offset="1" stop-color="#3e452e"/>
+    </linearGradient>
+    <linearGradient id="strap" x2="1" y2="0">
+      <stop stop-color="#252823"/>
+      <stop offset=".25" stop-color="#3b3e32"/>
+      <stop offset=".8" stop-color="#33372b"/>
+      <stop offset="1" stop-color="#22251f"/>
+    </linearGradient>
+    <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1h6M0 4h6" stroke="#dfdfb5" stroke-opacity=".09"/>
+      <path d="M1 0v6M4 0v6" stroke="#141810" stroke-opacity=".17"/>
+    </pattern>
+    <pattern id="marks" width="11" height="11" patternUnits="userSpaceOnUse" patternTransform="rotate(40)">
+      <path d="M0 0v11" stroke="#d3b06b" stroke-width="6"/>
+    </pattern>
+  </defs>
+
+  <rect x="27" y="34" width="726" height="433" rx="44" fill="#20241d" opacity=".16"/>
+  <rect x="16" y="26" width="748" height="432" rx="42" fill="#272c22"/>
+  <rect x="18" y="17" width="744" height="431" rx="40" fill="url(#olive)" stroke="#343b2b" stroke-width="3"/>
+  <rect x="29" y="27" width="722" height="410" rx="31" fill="url(#weave)"/>
+  <rect x="33" y="31" width="714" height="402" rx="28" fill="none" stroke="#d0c997" stroke-opacity=".24" stroke-width="2"/>
+  <rect x="42" y="40" width="696" height="384" rx="22" fill="none" stroke="#20261a" stroke-opacity=".65" stroke-dasharray="3 5" stroke-width="2"/>
+
+  <path d="M31 148q4-12 19-12h680q15 0 19 12M31 322q4 12 19 12h680q15 0 19-12" fill="none" stroke="#313822" stroke-opacity=".63" stroke-width="3"/>
+  <path d="M34 151q4-10 17-10h678q13 0 17 10M34 319q4 10 17 10h678q13 0 17-10" fill="none" stroke="#c1c097" stroke-opacity=".23" stroke-width="2"/>
+
+  <g fill="#242820" opacity=".26">
+    <rect x="138" y="20" width="60" height="435" rx="9"/>
+    <rect x="584" y="20" width="60" height="435" rx="9"/>
+  </g>
+  <g fill="url(#strap)" stroke="#242820" stroke-width="2">
+    <rect x="143" y="13" width="46" height="438" rx="7"/>
+    <rect x="591" y="13" width="46" height="438" rx="7"/>
+  </g>
+  <g fill="url(#weave)">
+    <rect x="147" y="20" width="38" height="424" rx="4"/>
+    <rect x="595" y="20" width="38" height="424" rx="4"/>
+  </g>
+  <path d="M151 26v412m30-412v412m418-412v412m30-412v412" stroke="#b0ad87" stroke-opacity=".33" stroke-dasharray="3 5"/>
+
+  <g fill="#282e22" stroke="#90936c" stroke-width="1.5">
+    <circle cx="58" cy="59" r="6"/>
+    <circle cx="722" cy="59" r="6"/>
+    <circle cx="58" cy="404" r="6"/>
+    <circle cx="722" cy="404" r="6"/>
+  </g>
+
+  <rect x="50" y="203" width="80" height="57" rx="5" fill="#383e2b" stroke="#646b46"/>
+  <text x="90" y="242" fill="#e5d9a7" font-family="monospace" font-weight="bold" font-size="35" text-anchor="middle">C4</text>
+  <rect x="657" y="207" width="68" height="11" rx="3" fill="url(#marks)" opacity=".8"/>
+  <rect x="657" y="225" width="68" height="11" rx="3" fill="url(#marks)" opacity=".57"/>
+  <rect x="657" y="243" width="68" height="11" rx="3" fill="url(#marks)" opacity=".34"/>
+</svg>

@@ -1,0 +1,133 @@
+.calculator-page {
+    max-width: 820px;
+    margin-top: 24px;
+}
+
+.calculator-page h1 {
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.calc-stage {
+    display: grid;
+    justify-items: center;
+    padding: clamp(28px, 5vw, 50px) clamp(20px, 13%, 110px);
+    background: url("calculator-shell.svg") center / 100% 100% no-repeat;
+}
+
+.calc-container {
+    width: min(100%, 390px);
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 2px solid #1d211a;
+    border-radius: 12px;
+    background-color: #33392a;
+    box-shadow: inset 0 1px #73795d, 0 6px 18px rgba(20, 24, 16, 0.38);
+}
+
+.screen {
+    display: grid;
+    align-content: center;
+    min-height: 80px;
+    box-sizing: border-box;
+    margin-bottom: 14px;
+    padding: 14px 16px;
+    border: 1px solid #626043;
+    border-radius: 6px;
+    background-color: #1a1b14;
+    color: #ffd078;
+    text-shadow: 0 0 10px rgba(255, 182, 74, 0.32);
+    text-align: right;
+    font: 600 clamp(22px, 6vw, 34px) / 1.25 monospace;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 10px;
+}
+
+.digits,
+.other {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.other {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.key {
+    min-height: 48px;
+    padding: 0 4px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #dfddc3;
+    color: #25291d;
+    box-shadow: inset 0 -3px rgba(24, 28, 19, 0.19);
+    font: inherit;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.other .key {
+    background-color: #b9bd96;
+}
+
+.other .result {
+    background-color: #ffc670;
+    color: #2a2214;
+}
+
+.other .clear {
+    background-color: #9c4c39;
+    color: #fff7e5;
+}
+
+.key:hover {
+    filter: brightness(0.94);
+}
+
+.key:active {
+    transform: translateY(1px);
+}
+
+.key:focus-visible {
+    outline: 2px solid #ffd078;
+    outline-offset: 2px;
+}
+
+@media (max-width: 600px) {
+    .calc-stage {
+        padding-inline: 7%;
+    }
+
+    .calc-container {
+        padding: 10px;
+    }
+
+    body:has(.calculator-page) header {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 12px 20px;
+    }
+
+    body:has(.calculator-page) nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 14px;
+    }
+
+    body:has(.calculator-page) nav a {
+        margin-left: 0;
+    }
+}
